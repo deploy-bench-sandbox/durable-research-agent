@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "title": "Heat pumps in cold climates",
+      "text": "Air source heat pumps now keep most of their heating capacity down to minus fifteen degrees. Field trials in northern towns measured seasonal efficiency between 2.6 and 3.1, which beats electric resistance heating by a wide margin. Installers report that sizing errors, not the outdoor temperature, explain most complaints from households. Homes with poor insulation still need a backup heater on the coldest nights."
+    },
+    {
+      "title": "Home batteries and evening peaks",
+      "text": "Home batteries shift solar output from the afternoon to the evening peak. A study of 900 households found that a ten kilowatt hour battery covered the evening demand of a typical home on four days out of five. Savings depend heavily on the tariff: flat tariffs leave little room, while time of use tariffs pay back the battery within nine years. Battery wear stayed below the warranty limit in every monitored home."
+    },
+    {
+      "title": "Insulation before equipment",
+      "text": "Insulation upgrades cut heating demand by a quarter in the average older home. Researchers compared retrofits that started with insulation against retrofits that started with new heating equipment. Homes that insulated first could install smaller heat pumps and paid less overall. The order of the work mattered more than the brand of the equipment."
+    },
+    {
+      "title": "Community solar access",
+      "text": "Community solar lets renters buy a share of a shared array instead of installing panels on their own roof. Subscriptions grew fastest in cities where the utility credited the share directly on the electricity bill. Renters cited the absence of upfront cost as the main reason to join. Programs without bill credits struggled to keep subscribers after the first year."
+    },
+    {
+      "title": "Smart thermostats and behavior",
+      "text": "Smart thermostats saved between eight and twelve percent of heating energy in a two year trial. Most of the savings came from automatic setbacks at night and while the home was empty. Households that overrode the schedule often lost half of the savings. Clear feedback on the display reduced the number of overrides."
+    },
+    {
+      "title": "Grid upgrades for electrification",
+      "text": "Electrifying heating raises winter peaks on local distribution grids. Utilities in the study planned transformer upgrades on one street in six over the next decade. Spreading heat pump demand with smart controls delayed a third of those upgrades. Coordinated charging of home batteries had a similar effect on evening peaks."
+    },
+    {
+      "title": "Financing home retrofits",
+      "text": "Low interest loans tied to the property helped owners finance retrofits that pay back over fifteen years. Uptake rose when the loan stayed with the home after a sale. Grants alone reached fewer households because the budget ran out early each year. Combining a small grant with a long loan reached the widest range of incomes."
+    },
+    {
+      "title": "Measuring real savings",
+      "text": "Measured savings from retrofits often fall short of engineering estimates. The gap was largest in homes where occupants raised the temperature after the upgrade. Metering the home for a full year before and after the work gave the most reliable figures. Programs that paid installers for measured savings saw smaller gaps."
+    }
+  ]
+}
